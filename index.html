@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컴퓨터공학과 | 학생 포트폴리오</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    font-family:'Noto Sans KR',sans-serif;
+    background:#f8f9fa;
+}
+
+.top-bar{
+    background:#003876;
+    color:white;
+    padding:8px 0;
+    font-size:14px;
+}
+
+.hero{
+    background:
+    linear-gradient(rgba(0,40,85,0.7),
+    rgba(0,40,85,0.7)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+    background-size:cover;
+    background-position:center;
+    height:420px;
+    display:flex;
+    align-items:center;
+    color:white;
+}
+
+.section-title{
+    color:#003876;
+    font-weight:700;
+    border-left:5px solid #003876;
+    padding-left:15px;
+    margin-bottom:30px;
+}
+
+.info-card{
+    border:none;
+    border-top:4px solid #003876;
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-5px);
+}
+
+.footer{
+    background:#00264d;
+    color:white;
+    padding:30px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 상단 정보 -->
+<div class="top-bar">
+    <div class="container">
+        Computer Science Portfolio Site
+    </div>
+</div>
+
+<!-- 네비게이션 -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+<div class="container">
+
+<a class="navbar-brand fw-bold text-primary" href="#">
+컴퓨터공학과 포트폴리오
+</a>
+
+<button class="navbar-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="#intro">학생소개</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="#projects">프로젝트</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="#skills">기술역량</a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="#github">GitHub</a>
+    </li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- 메인 배너 -->
+<section class="hero">
+<div class="container">
+
+<h1 class="display-4 fw-bold">
+홍길동
+</h1>
+
+<h4 class="mb-4">
+Computer Science Student
+</h4>
+
+<p class="lead">
+소프트웨어 개발과 인공지능 분야를 연구하는
+컴퓨터공학과 학생 포트폴리오
+</p>
+
+</div>
+</section>
+
+<!-- 학생 소개 -->
+<section id="intro" class="py-5">
+<div class="container">
+
+<h2 class="section-title">학생 소개</h2>
+
+<div class="card shadow-sm">
+<div class="card-body p-4">
+
+<table class="table">
+<tr>
+    <th width="20%">이름</th>
+    <td>홍길동</td>
+</tr>
+
+<tr>
+    <th>전공</th>
+    <td>컴퓨터공학과</td>
+</tr>
+
+<tr>
+    <th>관심 분야</th>
+    <td>웹 개발, 인공지능, 데이터베이스</td>
+</tr>
+
+<tr>
+    <th>소개</th>
+    <td>
+        다양한 소프트웨어 프로젝트를 수행하며
+        문제 해결 능력과 협업 역량을 키우고 있습니다.
+        사용자 중심의 서비스를 개발하는 엔지니어를 목표로 하고 있습니다.
+    </td>
+</tr>
+</table>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- 프로젝트 -->
+<section id="projects" class="py-5 bg-white">
+<div class="container">
+
+<h2 class="section-title">주요 프로젝트</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="card info-card shadow-sm h-100">
+<div class="card-body">
+
+<h5>학사관리 시스템</h5>
+
+<p>
+학생, 교수, 강의 정보를 관리하는
+웹 기반 시스템 개발
+</p>
+
+<hr>
+
+<p>
+<b>기술</b><br>
+Java / Spring / MySQL
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card info-card shadow-sm h-100">
+<div class="card-body">
+
+<h5>실시간 채팅 플랫폼</h5>
+
+<p>
+WebSocket 기반의 실시간 채팅 서비스
+</p>
+
+<hr>
+
+<p>
+<b>기술</b><br>
+Spring Boot / WebSocket
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card info-card shadow-sm h-100">
+<div class="card-body">
+
+<h5>AI 이미지 분류기</h5>
+
+<p>
+CNN 모델을 활용한 이미지 분류 프로젝트
+</p>
+
+<hr>
+
+<p>
+<b>기술</b><br>
+Python / TensorFlow
+</p>
+
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- 기술 역량 -->
+<section id="skills" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="section-title">기술 역량</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h5>Programming</h5>
+
+<div class="progress mb-3">
+<div class="progress-bar" style="width:90%">
+Java
+</div>
+</div>
+
+<div class="progress mb-3">
+<div class="progress-bar bg-success" style="width:85%">
+Python
+</div>
+</div>
+
+<div class="progress mb-3">
+<div class="progress-bar bg-info" style="width:80%">
+JavaScript
+</div>
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<h5>Framework & Tools</h5>
+
+<ul class="list-group">
+<li class="list-group-item">Spring Boot</li>
+<li class="list-group-item">Bootstrap</li>
+<li class="list-group-item">Git / GitHub</li>
+<li class="list-group-item">MySQL</li>
+<li class="list-group-item">Linux</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- GitHub -->
+<section id="github" class="py-5">
+<div class="container">
+
+<h2 class="section-title">GitHub Repository</h2>
+
+<div class="card shadow-sm">
+<div class="card-body text-center">
+
+<h4>개발 활동 기록</h4>
+
+<p>
+프로젝트 소스코드와 학습 기록을 확인할 수 있습니다.
+</p>
+
+<a href="https://github.com/your-id"
+   class="btn btn-primary btn-lg">
+    GitHub 방문
+</a>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- 하단 -->
+<footer class="footer">
+<div class="container">
+
+<h5>컴퓨터공학과 학생 포트폴리오</h5>
+
+<p>
+Computer Science Student Portfolio Website
+</p>
+
+<p class="mb-0">
+© 2026 All Rights Reserved.
+</p>
+
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
